@@ -37,9 +37,9 @@
 
 ### 方式一：让 AI 安装（推荐）
 
-在目标项目中对 AI 助手说一句话（仓库推到 GitHub 后，把链接换成实际地址）：
+在目标项目中对 AI 助手说一句话：
 
-> 请读取 https://github.com/&lt;your-name&gt;/write-tech-doc/blob/main/AGENTS.md ，并按其中步骤安装 write-tech-doc skill
+> 请读取 https://github.com/woyaofangjia/write_my_doc/blob/main/AGENTS.md ，并按其中步骤安装 write-tech-doc skill
 
 如果仓库已 clone 到本地：
 
